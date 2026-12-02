@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="mn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Багшийн нэр · Биологийн багш</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&amp;family=Inter:wght@400;600;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style id="css">
+:root{--bg:#fdfcf8;--ink:#1d1820;--mut:#5b5463;--line:rgba(29,24,32,.07);--card:#fff;--bd:rgba(29,24,32,.18);--pink:#f9bdd0;--blue:#b9dfe8;--pur:#c9b8f4;--tick:#b7a2ee;--band:#f4a6bd;--onacc:#1d1820;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16111d;--ink:#f3eefb;--mut:#b9b0c6;--line:rgba(255,255,255,.06);--card:#221b2e;--bd:rgba(255,255,255,.2);--pink:#7a3a58;--blue:#285566;--pur:#5b4596;--tick:#5b4596;--band:#5a2a44;--onacc:#f3eefb}}
+:root[data-theme="dark"]{--bg:#16111d;--ink:#f3eefb;--mut:#b9b0c6;--line:rgba(255,255,255,.06);--card:#221b2e;--bd:rgba(255,255,255,.2);--pink:#7a3a58;--blue:#285566;--pur:#5b4596;--tick:#5b4596;--band:#5a2a44;--onacc:#f3eefb}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 90px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 Inter,"Segoe UI",Arial,sans-serif;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:26px 26px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.mono{font-family:"IBM Plex Mono","Courier New",monospace;font-size:.72rem;letter-spacing:.04em;text-transform:uppercase}
+.serif{font-family:"Playfair Display",Georgia,serif;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+.bar{background:var(--blue);color:var(--onacc);text-align:center;padding:.35rem 1rem;font-size:.7rem}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;padding:.7rem 1rem;background:var(--bg)}
+nav{max-width:1100px;margin:auto;display:flex;align-items:center;gap:1rem;flex-wrap:wrap;border:1px solid var(--bd);border-radius:10px;padding:.5rem .9rem;background:var(--card)}
+.logo{font-size:1.9rem;text-decoration:none;margin-right:auto}
+nav .links{display:flex;gap:1.1rem;overflow-x:auto;max-width:100%}
+nav .links a{text-decoration:none;font-size:.78rem;white-space:nowrap}
+nav .links a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--ink);border-radius:99px;padding:.45rem 1rem;background:var(--card);color:var(--ink);font:600 .85rem Inter,sans-serif;text-decoration:none}
+.btn::before{content:"";width:.7rem;height:.7rem;border-radius:50%;background:var(--pink);border:1px solid var(--bd)}
+.btn:hover{background:var(--pink);color:var(--onacc)}
+.wrap{max-width:1100px;margin:auto;padding:0 1rem}
+.hero{text-align:center;padding:5rem 1rem 4rem;position:relative}
+.hero h1{margin:1.5rem auto 1rem;max-width:15ch;font-size:clamp(2.4rem,8vw,5.2rem)}
+mark{background:var(--pink);color:var(--onacc);font:800 1em Inter,sans-serif;letter-spacing:-.04em;padding:0 .2em;box-shadow:0 0 0 1px var(--bd)}
+.tag{display:inline-block;background:var(--blue);color:var(--onacc);padding:.35rem .7rem;box-shadow:2px 2px 0 var(--bd)}
+.sticker{position:absolute;font-size:2.4rem;transform:rotate(-12deg)}
+.hero p{max-width:46ch;margin:0 auto 1.5rem;color:var(--mut)}
+.hero .row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.tick{background:var(--tick);color:var(--onacc);border-block:1px solid var(--bd);overflow:hidden;white-space:nowrap;padding:.55rem 0}
+.tick div{display:inline-block;animation:run 30s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.tick div{animation:none}html{scroll-behavior:auto}}
+section{padding:4.5rem 0}
+h2{font-size:clamp(1.9rem,5vw,3rem);margin:.5rem 0 1rem}
+.lead{max-width:56ch;color:var(--mut);margin:0 0 2rem}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:2.5rem;align-items:start}
+.photo{background:var(--pur);border:1px solid var(--bd);border-radius:14px;aspect-ratio:4/5;display:grid;place-items:center;position:relative;color:var(--onacc)}
+.photo b{font:800 7rem/1 "Playfair Display",Georgia,serif}
+.photo .tag{position:absolute;left:-.6rem;bottom:1.2rem;font-size:.68rem}
+dl{margin:0 0 1.5rem;display:grid;grid-template-columns:max-content 1fr;gap:.6rem 1.2rem}
+dt{font-weight:800}dd{margin:0;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none;margin:.8rem 0 0}
+.chips li{border:1px solid var(--bd);border-radius:99px;padding:.3rem .85rem;font-size:.85rem;color:var(--onacc)}
+.chips li:nth-child(3n+1){background:var(--pink)}.chips li:nth-child(3n+2){background:var(--blue)}.chips li:nth-child(3n){background:var(--pur)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+.card{border:1px solid var(--bd);border-radius:14px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}
+.ph{height:120px;display:grid;place-items:center;font-size:3rem;background:var(--card);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:16px 16px}
+.cb{padding:1rem;flex:1;display:flex;flex-direction:column;gap:.6rem;color:var(--onacc)}
+.p1 .cb{background:var(--pink)}.p2 .cb{background:var(--blue)}.p3 .cb{background:var(--pur)}
+.cb h3{margin:0;font-size:1.05rem;text-align:center}
+.cb p{margin:0;font-size:.85rem}
+.cb .btn{align-self:center;font-size:.75rem;padding:.3rem .8rem}
+details{background:rgba(255,255,255,.45);border-radius:8px;padding:.4rem .7rem;font-size:.85rem}
+summary{cursor:pointer;font-weight:600}
+details ul{margin:.4rem 0 .2rem;padding-left:1.1rem}
+.mat{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem}
+.mat .card{padding:1.2rem;gap:.4rem;text-align:center}
+.mat .em{font-size:2rem}.mat b{display:block}.mat span{color:var(--mut);font-size:.8rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;align-items:start}
+.tasks{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.tasks li{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:.6rem .9rem}
+.tasks li::before{content:"";display:inline-block;width:.7rem;height:.7rem;border-radius:50%;background:var(--pur);border:1px solid var(--bd);margin-right:.6rem}
+.tw{overflow-x:auto;border:1px solid var(--bd);border-radius:14px;background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{padding:.7rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--blue);color:var(--onacc)}
+td:last-child,th:last-child{text-align:right}
+tfoot td{font-weight:800}
+.contact{background:var(--band);background-image:linear-gradient(rgba(255,255,255,.18) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.18) 1px,transparent 1px);background-size:22px 22px;border-block:1px solid var(--bd);text-align:center}
+.contact .card{padding:1.2rem;gap:.4rem;text-align:center;align-items:center}
+.contact .card span{color:var(--mut);font-size:.85rem;overflow-wrap:anywhere}
+footer{padding:2rem 1rem;text-align:center;color:var(--mut);font-size:.85rem}
+@media(max-width:760px){.about{grid-template-columns:1fr}.photo{max-width:260px}.sticker{display:none}section{padding:3rem 0}}
+#app.ed [contenteditable=true]{outline:1px dashed var(--ink);outline-offset:2px;cursor:text}
+#bar{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:20;display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;max-width:calc(100% - 2rem);background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:.5rem}
+#bar:empty{display:none}
+#bar input{font:inherit;padding:.4rem .7rem;border:1px solid var(--bd);border-radius:99px;background:var(--bg);color:var(--ink);width:9rem}
+#st{font-size:.8rem;color:var(--mut)}
+.eo::before{display:none}
+.eo{font-size:.75rem;padding:.3rem .8rem}
+.eo.x{padding:.1rem .5rem;margin-left:.4rem}
+</style></head><body><div id="app" data-n="Багшийн нэр">
+<div class="bar mono">Шинэ хичээлийн жилийн мэнд хүргэе</div>
+<header>
+<nav aria-label="Үндсэн цэс">
+<a class="logo serif" href="#top">Дэлгэрмаа</a>
+<div class="links"><a href="#about">Миний тухай</a><a href="#lessons">Хичээл</a><a href="#materials">Материал</a><a href="#tasks">Даалгавар</a></div>
+<a class="btn" href="#contact">Холбоо барих</a>
+</nav>
+</header>
+<main id="top">
+<div class="hero">
+<span class="sticker" style="left:12%;top:3rem" aria-hidden="true">🧬</span>
+<span class="sticker" style="right:12%;top:5rem;transform:rotate(10deg)" aria-hidden="true">🔬</span>
+<span class="tag mono">Амьд ертөнцийн гайхамшгийг олж нээцгээе</span>
+<h1 class="serif"><font face="Inter, sans-serif"><span style="letter-spacing: -2.45504px; background-color: rgb(122, 58, 88);">Суралцах хамтран бүтээх цахим орчин</span></font></h1>
+<p>Сайтын зорилго:</p><div>Биологийн багшийн мэргэжлийн мэдээлэл, ажлын туршлага бэлтгэсэн хичээлүүдээ нэг дор төвлөрүүлж, сурагч, эцэг эх, хамт олонд нээлттэй хуваалцах цахим орчин бүрдүүлэх.</div><p></p>
+<div class="row"><a class="btn" href="#lessons">Хичээлүүдийг үзэх</a><a class="btn" href="#contact">Надтай холбогдох</a></div>
+</div>
+<div class="tick mono" aria-hidden="true"><div>Суралцах | Хөгжих | Хамтран бүтээх | Суралцах | Хөгжих | Хамтран бүтээх | Суралцах | Хөгжих | Хамтран бүтээх | Суралцах | Хөгжих | Хамтран бүтээх |</div></div>
+
+<section id="about"><div class="wrap about">
+<div class="photo"><img src="/_blob/6d98d0bb739184007944f5db5a59abde" alt="Багшийн зураг" style="position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; border-radius: 13px;"><b aria-hidden="true" style="display: none;">Б</b><span class="tag mono">Зургаа энд оруулна</span></div>
+<div>
+<span class="tag mono">Миний тухай</span>
+<h2 class="serif">Биологийн багш</h2>
+<dl>
+<dt>Боловсрол</dt><dd>Монгол Улсын Их Сургуулийг 2028 онд баклавр, 2029 онд магистр төгссөн.</dd>
+<dt>Мэргэжил</dt><dd>Биологийн багш</dd>
+<dt>Ажлын туршлага</dt><dd>Шинэ Монгол сургуульд 2028 оноос хойш ажиллаж байна.</dd>
+<dt>Багшлах арга барил</dt><dd>Биологийн хичээлийн амьд организмын бүтэц, үйл ажиллагаа, байгалийн зүй тогтлыг танин мэдэх замаар суралцагчдыг ажиглах, харьцуулах, дүгнэлт хийх, анхаарлаа төвлөрүүлэх, хамтын ажиллагааг нь дэмжих чадварыг хөгжүүлдэг. Хичээл бүрт онол практикийг уялдуулж, видео хичээл үзүүлж хамтдаа хөгжилтэй байдлаар дасгал даалгавар хийж үнэлүүлэн, суралцагч бүрт ойлгомжтой, хүртээмжтэй, идэвхтэй оролцоог хангасан орчинг бүрдүүлэхийг эрхэмлэдэг.<div><br></div></dd>
+<dt>Үзэл баримтлал</dt><dd>Амьд ертөнцийн гайхамшгийг сурагч бүрд ойлгомжтой, сонирхолтой байдлаар хүргэж, шинжлэх ухаанч сэтгэлгээтэй, байгальд ээлтэй бүтээлч иргэнийг төлөвшүүлэхийг зорьдог.</dd>
+<dt>Амжилт, бүтээл</dt><dd>Ээлжит хичээлийн төлөвлөгөө боловсруулдаг. Лабораторийн ажил даалгавар зохион байгуулах удирдах. Суралцагчдын нас онцлогт тохирсон арга зүй хэрэглэдэг.&nbsp; &nbsp;Суралцагчдыг идэвхжүүлэх, бие даан суралцах сэдэл төрүүлэх. Багаар хамтарч ажиллах чадварт суралцуулах.</dd>
+</dl>
+<strong>Миний ур чадвар</strong>
+<ul class="chips">
+<li>Харилцааны соёлтой</li><li>Лабораторийн ажил удирдах</li><li>Цахим агуулга бүтээх</li><li>Үнэлгээ, рубрик зохиох</li><li>Төсөлт сургалт</li><li>Эцэг эхтэй хамтран ажиллах</li>
+<li>Багаар болон бие даан ажиллах чадвартай</li><li>Цаг баримталдаг</li><li>Бүтээлч сэтгэлгээтэй</li><li>Дасан зохицох чадвар сайтай</li><li>Видео зураг эвлүүлэг, контент боловсруулах</li><li>AI зөв ашиглаж чаддаг</li><li>Төлөвлөх зохион байгуулах</li><li>Мэдээллээ боловсруулах, дүн шинжилгээ хийх&nbsp;</li><li>Бичиг баримт боловсруулах</li></ul>
+</div></div></section>
+
+<section id="lessons"><div class="wrap">
+<span class="tag mono">Хичээл</span>
+<h2 class="serif">Миний бүтээсэн хичээлүүд</h2>
+<p class="lead">Хичээл бүр зорилго, агуулга, төлөвлөгөө, үр дүнтэй. Дэлгэрэнгүйг нээж үзнэ үү.</p>
+<div class="cards">
+
+<article class="card p2"><div class="ph" aria-hidden="true">🧬</div><div class="cb"><h3>Удамшил ба хувьсал</h3><p>10-р анги · 2 удаагийн оролт&nbsp;</p>
+<details><summary>Дэлгэрэнгүй</summary><ul><li>Зорилго: удамшлын хуулийг бодлогоор хэрэглэх</li><li>Агуулга: ген, хромосом, байгалийн шалгарал</li><li>Төлөвлөгөө: 5 долоо хоног</li><li>Үр дүн: гэр бүлийн удмын модны төсөл</li></ul></details>
+<a class="btn" href="#materials">Материал үзэх</a></div></article>
+<article class="card p3"><div class="ph" aria-hidden="true">🌿</div><div class="cb"><h3>Экологи ба байгаль хамгаалал</h3><p>11-р анги · нэг ээлжийн оролт</p>
+<details><summary>Дэлгэрэнгүй</summary><ul><li>Зорилго: экосистемийн харилцан холбоог тайлбарлах</li><li>Агуулга: хүнсний гинж, биологийн төрөл зүйл</li><li>Төлөвлөгөө: 3 долоо хоног</li><li>Үр дүн: сургуулийн орчны судалгаа</li></ul></details>
+<a class="btn" href="#materials">Материал үзэх</a></div></article>
+</div></div></section>
+
+<section id="materials" style="padding-top:0"><div class="wrap">
+<span class="tag mono">Сургалтын материал</span>
+<h2 class="serif">Ашиглах ном, материал</h2>
+<p class="lead">Бүх материалыг гар утас, компьютер, таблетаас нээж болно.</p>
+<div class="mat">
+
+
+
+<div class="card"><div class="em" aria-hidden="true">📚</div><b>Хичээлийн ппт</b><span><br></span><a class="btn fl" href="/_blob/4ad80516a144398e6205fa1b42c4620a" target="_blank" rel="noopener">Нээх</a></div>
+
+<div class="card"><div class="em" aria-hidden="true">🎧</div><b>Аудио материал</b><span>Явахдаа сонсож давтана</span></div></div></div></section>
+
+<section id="tasks" style="padding-top:0"><div class="wrap two">
+<div>
+<span class="tag mono">Даалгавар, үнэлгээ</span>
+<h2 class="serif">Юу хийж, яаж үнэлэх вэ</h2>
+<ul class="tasks">
+<li>Бие даалт, гэрийн даалгаврын заавар</li><li>Багийн ажил</li><li>Google Forms сорил</li>
+<li>Ирц</li></ul>
+</div>
+<div>
+<h2 class="serif" style="font-size:1.6rem">Үнэлгээний рубрик</h2>
+<div class="tw"><table>
+<thead><tr><th>Шалгуур</th><th>Оноо</th></tr></thead>
+<tbody><tr><td>Мэдлэгээ ойлгосон байдал</td><td>40</td></tr><tr><td>Ажиглалт, дүгнэлт</td><td>30</td></tr><tr><td>Хамтын ажиллагаа</td><td>20</td></tr><tr><td>Ирц&nbsp;</td><td>10</td></tr></tbody>
+<tfoot><tr><td>Нийт</td><td>100</td></tr></tfoot>
+</table></div>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<span class="tag mono">Харилцаа холбоо</span>
+<h2 class="serif">Асуух зүйл байна уу?</h2>
+<div class="cards">
+<div class="card"><span class="mono">Имэйл</span><b>Deegiitsengel123@gmail.com</b><a class="btn" href="mailto:Deegiitsengel123@gmail.com">Имэйл бичих</a></div>
+<div class="card"><span class="mono">Сургууль</span><b>Шинэ Монгол Сургууль</b><span>БЗД 25-р хороо Манлайбаатар Дамдинсүрэнгийн гудамж, 94645446</span></div>
+<div class="card"><span class="mono">Санал хүсэлт</span><b>Та санал хүсэлтээ имэйл рүү&nbsp; явуулна уу.&nbsp;&nbsp;</b><a class="btn" href="mailto:Deegiitsengel123@gmail.com?subject=Санал%20хүсэлт">Санал илгээх</a></div>
+</div></div></section>
+</main>
+<footer>©Ц.Дэлгэрмаа · 2026 · Бүх эрх хуулиар хамгаалагдана</footer>
+</div><script id="ed">
+(async()=>{
+const app=document.getElementById('app'),S='h1,h2,h3,p,dt,dd,li,td,th,b,strong,.tag,.bar,.logo,.btn,nav a,footer,.card span',
+R=['#lessons .cards','.chips','.tasks','#tasks tbody','.mat'];
+let A=null;
+const bar=document.createElement('div');bar.id='bar';document.body.append(bar);
+const say=t=>{const s=document.getElementById('st');if(s)s.textContent=t};
+const mk=(t,f,c)=>{const b=document.createElement('button');b.type='button';b.className='btn eo '+(c||'');b.textContent=t;b.contentEditable='false';b.setAttribute('data-eo','');b.onclick=e=>{e.preventDefault();f()};return b};
+function up(acc,cb){const i=document.createElement('input');i.type='file';i.accept=acc;i.onchange=async()=>{if(!i.files[0])return;say('Оруулж байна…');try{const a=await claude.use('assets');cb(await a.upload(i.files[0]));say('')}catch(e){say('Файл оруулах боломжгүй байна')}};i.click()}
+function setup(){
+app.querySelectorAll('[data-eo]').forEach(e=>e.remove());
+app.classList.add('ed');
+app.querySelectorAll(S).forEach(e=>e.contentEditable='true');
+app.querySelectorAll('details').forEach(d=>d.open=true);
+R.forEach(cs=>{const c=app.querySelector(cs);if(!c)return;
+if(c.children.length>1)[...c.children].forEach(it=>(it.tagName=='TR'?it.cells[0]:it).append(mk('✕',()=>{it.remove();setup()},'x')));
+(c.closest('.tw')||c).after(mk('＋ Нэмэх',()=>{const n=c.lastElementChild.cloneNode(true);n.querySelectorAll('[data-eo],.fl').forEach(e=>e.remove());n.querySelectorAll('a.btn').forEach(a=>a.setAttribute('href','#materials'));c.append(n);setup()}))});
+const ph=app.querySelector('.photo');
+const pb=mk('📷 Зураг',()=>up('image/*',r=>{ph.querySelectorAll('img').forEach(i=>i.remove());const i=new Image();i.src=r.url;i.alt='Багшийн зураг';i.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:13px';ph.prepend(i);ph.querySelector('b').style.display='none';setup()}));
+pb.style.cssText='position:absolute;top:.6rem;right:.6rem;z-index:2';ph.append(pb);
+app.querySelectorAll('.mat .card,#lessons article .cb').forEach(c=>c.append(mk('📎 Файл',()=>up('*/*',r=>{let a=c.querySelector('a.btn');if(!a){a=document.createElement('a');a.className='btn fl';a.textContent='Нээх';c.append(a)}a.href=r.url;a.target='_blank';a.rel='noopener';setup()}))));
+}
+function ui(ed){bar.replaceChildren();
+if(!ed){bar.append(mk('✏️ Засах',()=>{setup();ui(true)}));return}
+const i=document.createElement('input');i.placeholder='Таны нэр';i.setAttribute('aria-label','Таны нэр');
+const s=document.createElement('span');s.id='st';
+bar.append(i,mk('Нэр солих',()=>{const n=i.value.trim();if(!n)return;const w=document.createTreeWalker(app,4);let t;while(t=w.nextNode())t.nodeValue=t.nodeValue.split(app.dataset.n).join(n);document.title=document.title.split(app.dataset.n).join(n);app.dataset.n=n;i.value=''}),mk('💾 Хадгалах',save),mk('Болих',()=>location.reload()),s)}
+async function save(){say('Хадгалж байна…');
+const rows=[...app.querySelectorAll('#tasks tbody tr')];
+app.querySelector('#tasks tfoot td:last-child').textContent=rows.reduce((a,r)=>a+(parseInt(r.cells[1].textContent)||0),0);
+const em=app.querySelector('#contact .card b').textContent.trim();
+app.querySelectorAll('a[href^="mailto:"]').forEach(a=>a.setAttribute('href',a.getAttribute('href').replace(/mailto:[^?]*/,'mailto:'+em)));
+const c=app.cloneNode(true);
+c.querySelectorAll('[data-eo]').forEach(e=>e.remove());
+c.querySelectorAll('[contenteditable]').forEach(e=>e.removeAttribute('contenteditable'));
+c.querySelectorAll('details').forEach(d=>d.removeAttribute('open'));
+const h=[...document.head.querySelectorAll('meta[charset],meta[name=viewport],title,link[rel=preconnect],link[href*="fonts.googleapis"],style#css')].map(e=>e.outerHTML).join('\n');
+const html='<!DOCTYPE html>\n<html lang="mn"><head>'+h+'</head><body><div id="app" data-n="'+app.dataset.n.replace(/"/g,'&quot;')+'">'+c.innerHTML+'</div>'+document.getElementById('ed').outerHTML+'</body></html>';
+try{await A.publish(html)}catch(e){say('Хадгалж чадсангүй '+(e&&e.code||''))}}
+app.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.isContentEditable)e.preventDefault()});
+app.addEventListener('paste',e=>{if(e.target.isContentEditable){e.preventDefault();document.execCommand('insertText',false,e.clipboardData.getData('text/plain'))}});
+try{A=await claude.use('artifact');const u=await claude.use('user');if(A&&u&&((await u.canEdit())||(await u.isOwner())))ui(false)}catch(e){}
+})();
+</script></body></html>
